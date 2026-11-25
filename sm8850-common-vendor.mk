@@ -1636,7 +1636,6 @@ PRODUCT_PACKAGES += \
     audiohalservice.qti \
     qconfigservice \
     qcrilNrd \
-    vendor.dolby.dms.service \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.c2pa-aidl-service-qti \
     vendor.qti.hardware.capabilityconfigstore-service \
