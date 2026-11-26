@@ -29404,6 +29404,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/wfdhdcphalservice",
             ],
             shared_libs: [
+                "libwfdhdcp_persist",
                 "libc++",
                 "libbinder",
                 "libbinder_ndk",
