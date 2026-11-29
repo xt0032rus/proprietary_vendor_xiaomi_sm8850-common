@@ -64,8 +64,6 @@ on early-boot
     chmod 664 /sys/bus/coresight/devices/tmc_etr1/buffer_size
     chown system system /sys/bus/coresight/devices/modem_diag/enable_source
     chmod 660 /sys/devices/platform/soc/soc:modem_diag/modem_diag/enable_source
-    chown system system /sys/bus/coresight/devices/modem_diag
-    chmod 664 /sys/bus/coresight/devices/modem_diag
     chown root oem_2902 /sys/bus/coresight/reset_source_sink
     chmod 660 /sys/bus/coresight/reset_source_sink
     chown root oem_2902 /sys/devices/platform/soc/10048000.tmc/tmc_etr0/mem_type
@@ -125,8 +123,6 @@ on boot
     chmod 664 /sys/bus/coresight/devices/tmc_etr1/buffer_size
     chown system system /sys/bus/coresight/devices/modem_diag/enable_source
     chmod 660 /sys/devices/platform/soc/soc:modem_diag/modem_diag/enable_source
-    chown system system /sys/bus/coresight/devices/modem_diag
-    chmod 664 /sys/bus/coresight/devices/modem_diag
     chown root oem_2902 /sys/bus/coresight/reset_source_sink
     chmod 660 /sys/bus/coresight/reset_source_sink
     chown root oem_2902 /sys/devices/platform/soc/10048000.tmc/tmc_etr0/mem_type
