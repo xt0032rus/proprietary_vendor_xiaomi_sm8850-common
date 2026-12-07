@@ -21216,6 +21216,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libwfdconfigutils.so",
             ],
             shared_libs: [
+                "libwfd_compat",
                 "libmmosal",
                 "liblog",
                 "libutils",
@@ -21353,6 +21354,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libwfdmmsrc_system.so",
             ],
             shared_libs: [
+                "libwfd_compat",
                 "libbinder",
                 "libmmosal",
                 "liblog",
@@ -21399,6 +21401,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libwfdnative.so",
             ],
             shared_libs: [
+                "libwfd_compat",
                 "libandroid_runtime",
                 "libui",
                 "libinput",
