@@ -325,7 +325,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
-    vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/dumpstate-xiaomi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dumpstate-xiaomi.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/hexlpservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hexlpservice.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/init/hlosminkdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hlosminkdaemon.rc \
@@ -797,8 +796,6 @@ PRODUCT_PACKAGES += \
     libdisplaydebug \
     libdisplayqos \
     libdisplayskuutils \
-    libdlbdsservice \
-    libdlbpreg \
     libdmap_consent_sdk \
     libdmshal \
     libdolbyclstc \
@@ -1076,7 +1073,6 @@ PRODUCT_PACKAGES += \
     libsnsutils \
     libsoc_helper \
     libsoc_helper_jni \
-    libspatializerparamstorage \
     libspcom \
     libspl \
     libssc_default_listener \
@@ -1105,7 +1101,6 @@ PRODUCT_PACKAGES += \
     libsv \
     libsv_common \
     libsvswcpu \
-    libswspatializeraidl_ext \
     libsynergy_loc_api \
     libsynx \
     libsys_info_cache \
@@ -1191,8 +1186,6 @@ PRODUCT_PACKAGES += \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
-    libdlbvolaidl \
-    libhwdapaidl \
     liblvacfsprocessingaidl \
     libmiwndnsprocessingaidl \
     libqcompostprocbundle \
@@ -1202,8 +1195,6 @@ PRODUCT_PACKAGES += \
     libspatializer_aosp_aidl_fourchannel \
     libspatializer_aosp_aidl_multichannel \
     libspatializer_aosp_aidl_sve \
-    libswgamedapaidl \
-    libswspatializeraidl \
     libvolumelistener \
     sva_plugin \
     vendor.display.color@1.0 \
@@ -1546,7 +1537,6 @@ PRODUCT_PACKAGES += \
     dataconnection-saidl.xml \
     datafactoryservice-saidl.xml \
     deviceinfo-saidl.xml \
-    dms-service.xml \
     dumpstate-xiaomi.xml \
     imsdcservice-saidl.xml \
     manifest_btaudiocoreservices_qti.xml \
@@ -1643,7 +1633,6 @@ PRODUCT_PACKAGES += \
     audiohalservice.qti \
     qconfigservice \
     qcrilNrd \
-    vendor.dolby.dms.service \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.c2pa-aidl-service-qti \
     vendor.qti.hardware.capabilityconfigstore-service \
