@@ -1,0 +1,17 @@
+android_app_import {
+    name: "ViPER4Android",
+    apk: "ViPER4Android-2.1.2.3.apk",
+    product_specific: true,
+    presigned: true,
+    preprocessed: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libv4a_aidl",
+    vendor: true,
+    relative_install_path: "soundfx",
+    srcs: ["libv4a_aidl.so"],
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: ["liblog", "libbinder_ndk", "libbase", "libfmq", "libcutils"],
+}
