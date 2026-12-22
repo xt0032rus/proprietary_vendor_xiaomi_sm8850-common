@@ -2,8 +2,18 @@ android_app_import {
     name: "ViPER4Android",
     apk: "ViPER4Android-2.1.2.3.apk",
     product_specific: true,
+    privileged: true,
     presigned: true,
     preprocessed: true,
+    required: ["privapp-permissions-viper4android"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-viper4android",
+    src: "privapp-permissions-viper4android.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    product_specific: true,
 }
 
 cc_prebuilt_library_shared {
