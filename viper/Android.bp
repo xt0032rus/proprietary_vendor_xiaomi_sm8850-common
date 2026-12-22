@@ -1,10 +1,9 @@
 android_app_import {
     name: "ViPER4Android",
-    apk: "ViPER4Android-2.1.2.3.apk",
+    apk: "ViPER4Android-2.1.2.3-no-launcher.apk",
     product_specific: true,
     privileged: true,
-    presigned: true,
-    preprocessed: true,
+    certificate: "platform",
     required: ["privapp-permissions-viper4android"],
 }
 
