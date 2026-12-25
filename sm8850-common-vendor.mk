@@ -222,6 +222,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/acdbdata/sdz_model/sdz_model.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/sdz_model/sdz_model.bin \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.5.eai:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.5.eai \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.8.eai:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.8.eai \
+    vendor/xiaomi/sm8850-common/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_configurations_qti.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_configurations_qti.json \
+    vendor/xiaomi/sm8850-common/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_scenarios_qti.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_scenarios_qti.json \
+    vendor/xiaomi/sm8850-common/proprietary/vendor/etc/aidl/le_audio/aidl_default_vendor_audio_set_scenarios_qti.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_vendor_audio_set_scenarios_qti.json \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/android.hardware.security.onekeymint-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/android.hardware.security.onekeymint-service-qti.rc \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/audio/sku_canoe/adsp_sleep_monitor.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/adsp_sleep_monitor.conf \
     vendor/xiaomi/sm8850-common/proprietary/vendor/etc/audio/sku_canoe/audio_effects.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/audio_effects.conf \

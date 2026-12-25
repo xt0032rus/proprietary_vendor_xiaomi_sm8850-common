@@ -30070,6 +30070,13 @@ install_symlink {
 }
 
 filegroup {
+    name: "proprietary_le_audio_set_configurations_bfbs",
+    srcs: [
+        "proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs",
+    ],
+}
+
+filegroup {
     name: "proprietary_rildb_config_sql_files",
     srcs: [
         "proprietary/vendor/etc/qcril_database/upgrade/config/0006.0_config.sql",
