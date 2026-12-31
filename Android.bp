@@ -30115,3 +30115,16 @@ filegroup {
         "proprietary/vendor/etc/qcril_database/upgrade/other/0016_version_update_ecc_table.sql",
     ],
 }
+
+cc_prebuilt_binary {
+    name: "vendor.novatek.hardware.visdisplaysrv-service",
+    device_specific: true,
+    relative_install_path: "hw",
+    check_elf_files: false,
+    srcs: ["proprietary/odm/bin/hw/vendor.novatek.hardware.visdisplaysrv-service"],
+    strip: {
+        none: true,
+    },
+    init_rc: ["proprietary/odm/etc/init/vendor.novatek.hardware.visdisplaysrv-service.rc"],
+    vintf_fragments: ["proprietary/odm/etc/vintf/manifest/vendor.novatek.hardware.visdisplaysrv-service.xml"],
+}
